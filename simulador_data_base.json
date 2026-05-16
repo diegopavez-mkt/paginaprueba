@@ -1,0 +1,24 @@
+{
+  "galeria": [
+    { "id": 1, "url": "image/img1.png", "nombre": "Ganador de peso Marca Chancho $54.000", "categoria": "polvos", "alt": "Ganador Peso Chancho." },
+    { "id": 2, "url": "image/img2.png", "nombre": "Proteína Buey $33.000", "categoria": "polvos", "alt": "Proteína whey." },
+    { "id": 3, "url": "image/img3.png", "nombre": "Proteína Buey Pro Win $66.000", "categoria": "polvos", "alt": "Proteína whey pro." },
+    { "id": 4, "url": "image/img4.png", "nombre": "Ganador de Peso Mass Gayner $14.000", "categoria": "polvos", "alt": "Mass Gay-ner." },
+    { "id": 5, "url": "image/img5.png", "nombre": "Creatina Nutrexxx $10.000", "categoria": "polvos", "alt": "Creatina Nutrex." },
+    { "id": 6, "url": "image/img6.png", "nombre": "Azucar flor $124.000", "categoria": "polvos", "alt": "coca." },
+    { "id": 7, "url": "image/img7.png", "nombre": "El-Sure $30.000", "categoria": "polvos", "alt": "Ensure." },
+    { "id": 8, "url": "image/img8.png", "nombre": "Bandas Elasticas $4.000", "categoria": "elasticos", "alt": "Elasticos." },
+    { "id": 9, "url": "image/img9.png", "nombre": "Pesas discos $52.000", "categoria": "pesas", "alt": "Pesas discos." },
+    { "id": 10, "url": "image/img10.png", "nombre": "Mancuernas $14.000", "categoria": "pesas", "alt": "Mancuernas." },
+    { "id": 11, "url": "image/img11.png", "nombre": "Yunque $60.000", "categoria": "pesas", "alt": "Yunquee." },
+    { "id": 12, "url": "image/img12.png", "nombre": "Agua 1/2 Lt $1.200", "categoria": "bebida", "alt": "Agua." },
+    { "id": 13, "url": "image/img13.png", "nombre": "Bebida Isotonica $2.000", "categoria": "bebida", "alt": "isotonica." },
+    { "id": 14, "url": "image/img14.png", "nombre": "Bebida Energetica $1.800", "categoria": "bebida", "alt": "bebida sabor chicle." },
+    { "id": 15, "url": "image/img15.png", "nombre": "Cafeína $2.500", "categoria": "bebida", "alt": "Cafe." },
+    { "id": 16, "url": "image/img16.png", "nombre": "Bebida Electrizante $2.600", "categoria": "bebida", "alt": "Cermeza." },
+    { "id": 17, "url": "image/img17.png", "nombre": "Guantes de Box $30.000", "categoria": "otros", "alt": "Box." },
+    { "id": 18, "url": "image/img18.png", "nombre": "Keratina $15.000", "categoria": "otros", "alt": "keratina." },
+    { "id": 19, "url": "image/img19.png", "nombre": "Labial $5.000", "categoria": "otros", "alt": "labial." },
+    { "id": 20, "url": "image/img20.png", "nombre": "Guitarra Electrónica $300.000", "categoria": "otros", "alt": "guitarra." }
+  ]
+}
